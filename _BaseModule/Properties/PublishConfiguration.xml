@@ -1,0 +1,95 @@
+<Publish>
+  <ModId Value="" />
+  <DisplayName Value="Boeing 737 Max 8 (Core Pack)" />
+  <ShortDescription Value="Module to use along CS2 version of the mod Write Everywhere" />
+  <LongDescription># ✈️ Boeing 737 MAX 8 Core Pack
+
+🚨 **IMPORTANT – READ BEFORE USE**
+
+This is the **core livery pack** for the **Boeing 737 MAX 8**, featuring a shared aircraft model with three unique liveries, this pack will be a dependency for future B38M liveries.
+
+This pack contains:
+
+* **Default White**
+* **Factory Fictional** (custom grey design with my name!)
+* **Southwest Airlines** (inspired by the real-world livery)
+
+These textures are designed for **Cities: Skylines II**, letting you add one of the world’s most iconic narrow-body jets to your city’s airport.
+
+⚠️ **Disclaimer:** These liveries are **not exact replicas**. While some are based on real-world designs, all textures are hand-crafted for visual and creative use in-game.
+
+✍️ Every detail has been **painted manually**. If you enjoy this work and want to support my efforts, you're more than welcome to do so below.
+
+---
+
+## ✅ Required Mods
+
+* **Write Everywhere**
+  Enables custom liveries and texture rendering on vehicles.
+  👉 [Get it here](https://mods.paradoxplaza.com/mods/92908/Windows)
+
+---
+
+## ✈️ How to Use
+
+1. Install **Write Everywhere**.
+2. Subscribe to this **737 MAX 8 Core Pack**.
+3. Launch the game and open the **airport line tool**.
+4. Create or edit a line, and select:
+
+   ```
+   Boeing 737 MAX 8 – Default  
+   Boeing 737 MAX 8 – Factory Fictional  
+   Boeing 737 MAX 8 – Southwest Airlines
+   ```
+
+Each variant uses the same model with different liveries applied via the **Write Everywhere** system.
+
+A **prop version** is also included, perfect for decorative use. Search for `737 MAX 8` or `B38M` using **Find It**.
+
+🛠 **Troubleshooting Invisible Props:**
+If a prop appears invisible:
+
+* Press **CTRL + SHIFT + W**
+* Select the invisible aircraft
+* Go to **Templates &gt; Mods &gt; Boeing 737 MAX 8**
+* Reapply the correct texture
+
+---
+
+## 💬 Having Issues?
+
+If the aircraft doesn’t appear or textures are missing:
+
+* Make sure **Write Everywhere** is installed and enabled.
+* Restart the game after first-time installation.
+* Still stuck? Leave a comment on the mod page and I’ll help you out.
+
+---
+
+## 🛩️ Model Credit
+
+**Model:**
+["737 Max-8 (Free)"](https://skfb.ly/onOLC) by **AMPG** is licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+
+---
+
+## ❤️ Support &amp; Feedback
+
+Enjoying the pack? Want to support future liveries?
+
+👉 [Support me on PayPal](https://www.paypal.com/paypalme/nyokodev)
+
+Even a small tip goes a long way. Thank you for your support — and enjoy having the 737 MAX 8 in **Cities: Skylines II**!</LongDescription>
+  <Thumbnail Value="Properties/Thumbnail.png" />
+  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/boeing-737-max-8-core-pack.1853955/" />
+  <ModVersion Value="1.0" />
+  <GameVersion Value="1.*" />
+  <ChangeLog>#  v1.0.0r0
+\&lt;ADD CHANGES HERE\&gt;</ChangeLog>
+  <Tag Value="Code Mod" />
+  <Dependency Id="92908" ModVersion="" DisplayName="Write Everywhere" />
+  <ExternalLink Type="github" Url="https://github.com/klyte45/CS2-WEModuleTemplate" />
+  <ExternalLink Type="youtube" Url="https://www.youtube.com/@nyokoplays" />
+  <ExternalLink Type="kofi" Url="https://ko-fi.com/devnyoko/" />
+</Publish>
